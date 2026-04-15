@@ -1,0 +1,17 @@
+warning: the transform cache was reset.
+watchman warning:  Recrawled this watch 1 times, most recently because:
+dir missing from internal stateTo resolve, please review the information on
+https://facebook.github.io/watchman/docs/troubleshooting.html#recrawl
+To clear this warning, run:
+`watchman watch-del /home/cristian/Documentos/Veotrans/veotrans-app ; watchman watch-project /home/cristian/Documentos/Veotrans/veotrans-app`
+
+Recrawled this watch 1 times, most recently because:
+dir missing from internal stateTo resolve, please review the information on
+https://facebook.github.io/watchman/docs/troubleshooting.html#recrawl
+To clear this warning, run:
+`watchman watch-del /home/cristian/Documentos/Veotrans/veotrans-app ; watchman watch-project /home/cristian/Documentos/Veotrans/veotrans-app`
+
+Loading dependency graph, done.
+info Writing bundle output to:, test.bundle
+info Done writing bundle output
+warn Assets destination folder is not set, skipping...

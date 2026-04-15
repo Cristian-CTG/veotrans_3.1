@@ -1,0 +1,709 @@
+=== VeoTrans Build Script ===
+Loading nvm...
+Switching to Node 16...
+Now using node v16.20.2 (npm v8.19.4)
+✓ Using Node version: v16.20.2
+✓ Node path: /home/cristian/.nvm/versions/node/v16.20.2/bin/node
+✓ Node 16 detected - no OpenSSL legacy provider needed
+
+Applying metro-cache patch...
+Patching node_modules/react-native/node_modules/metro-cache/src/stableHash.js for OpenSSL 3.x compatibility...
+✓ Patch applied successfully!
+  Original file backed up to: node_modules/react-native/node_modules/metro-cache/src/stableHash.js.backup
+
+Cleaning previous build...
+
+> Configure project :react-native-localization
+WARNING: Configuration 'compile' is obsolete and has been replaced with 'implementation' and 'api'.
+It will be removed at the end of 2018. For more information see: http://d.android.com/r/tools/update-dependency-configurations.html
+
+> Task :@react-native-community_async-storage:clean
+> Task :app:clean
+> Task :react-native-android-open-settings:clean
+> Task :@react-native-community_slider:clean
+> Task :@react-native-community_masked-view:clean
+> Task :@react-native-community_netinfo:clean
+> Task :react-native-device-info:clean
+> Task :react-native-bluetooth-classic:clean
+> Task :react-native-gesture-handler:clean
+> Task :react-native-linear-gradient:clean
+> Task :react-native-localization:clean
+> Task :react-native-safe-area-context:clean
+> Task :react-native-splash-screen:clean
+> Task :react-native-vector-icons:clean
+> Task :react-native-screens:clean
+> Task :react-native-video:clean
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 7.0.
+Use '--warning-mode all' to show the individual deprecation warnings.
+See https://docs.gradle.org/6.9/userguide/command_line_interface.html#sec:command_line_warnings
+
+BUILD SUCCESSFUL in 9s
+16 actionable tasks: 16 executed
+
+Building release APK...
+
+> Configure project :react-native-localization
+WARNING: Configuration 'compile' is obsolete and has been replaced with 'implementation' and 'api'.
+It will be removed at the end of 2018. For more information see: http://d.android.com/r/tools/update-dependency-configurations.html
+
+> Task :@react-native-community_async-storage:preBuild UP-TO-DATE
+> Task :@react-native-community_async-storage:preReleaseBuild UP-TO-DATE
+> Task :@react-native-community_slider:preBuild UP-TO-DATE
+> Task :@react-native-community_slider:preReleaseBuild UP-TO-DATE
+> Task :@react-native-community_slider:compileReleaseAidl NO-SOURCE
+> Task :@react-native-community_netinfo:preBuild UP-TO-DATE
+> Task :@react-native-community_netinfo:preReleaseBuild UP-TO-DATE
+> Task :@react-native-community_async-storage:compileReleaseAidl NO-SOURCE
+> Task :@react-native-community_slider:compileReleaseRenderscript NO-SOURCE
+> Task :@react-native-community_netinfo:compileReleaseAidl NO-SOURCE
+> Task :@react-native-community_masked-view:preBuild UP-TO-DATE
+> Task :@react-native-community_masked-view:preReleaseBuild UP-TO-DATE
+> Task :@react-native-community_masked-view:compileReleaseAidl NO-SOURCE
+> Task :@react-native-community_netinfo:compileReleaseRenderscript NO-SOURCE
+> Task :@react-native-community_async-storage:compileReleaseRenderscript NO-SOURCE
+> Task :@react-native-community_masked-view:compileReleaseRenderscript NO-SOURCE
+> Task :@react-native-community_slider:checkReleaseManifest
+> Task :@react-native-community_async-storage:checkReleaseManifest
+> Task :@react-native-community_masked-view:checkReleaseManifest
+> Task :@react-native-community_netinfo:checkReleaseManifest
+> Task :@react-native-community_async-storage:generateReleaseBuildConfig
+> Task :@react-native-community_masked-view:generateReleaseBuildConfig
+> Task :@react-native-community_slider:generateReleaseBuildConfig
+> Task :@react-native-community_masked-view:generateReleaseResValues
+> Task :@react-native-community_masked-view:generateReleaseResources
+> Task :@react-native-community_async-storage:generateReleaseResValues
+> Task :@react-native-community_async-storage:generateReleaseResources
+> Task :@react-native-community_netinfo:generateReleaseBuildConfig
+> Task :@react-native-community_slider:generateReleaseResValues
+> Task :@react-native-community_slider:generateReleaseResources
+> Task :@react-native-community_netinfo:generateReleaseResValues
+> Task :@react-native-community_netinfo:generateReleaseResources
+> Task :@react-native-community_masked-view:packageReleaseResources
+> Task :@react-native-community_netinfo:packageReleaseResources
+> Task :@react-native-community_async-storage:packageReleaseResources
+> Task :@react-native-community_slider:packageReleaseResources
+> Task :@react-native-community_masked-view:processReleaseManifest
+> Task :@react-native-community_async-storage:processReleaseManifest
+> Task :@react-native-community_netinfo:processReleaseManifest
+> Task :@react-native-community_slider:processReleaseManifest
+> Task :@react-native-community_slider:generateReleaseRFile
+> Task :@react-native-community_slider:prepareLintJar UP-TO-DATE
+> Task :@react-native-community_slider:generateReleaseSources
+> Task :@react-native-community_masked-view:generateReleaseRFile
+> Task :@react-native-community_masked-view:prepareLintJar UP-TO-DATE
+> Task :@react-native-community_masked-view:generateReleaseSources
+> Task :@react-native-community_async-storage:generateReleaseRFile
+> Task :@react-native-community_async-storage:prepareLintJar UP-TO-DATE
+> Task :@react-native-community_async-storage:generateReleaseSources
+> Task :@react-native-community_masked-view:javaPreCompileRelease
+> Task :@react-native-community_slider:javaPreCompileRelease
+> Task :@react-native-community_async-storage:javaPreCompileRelease
+> Task :@react-native-community_netinfo:generateReleaseRFile
+> Task :@react-native-community_netinfo:prepareLintJar UP-TO-DATE
+> Task :@react-native-community_netinfo:generateReleaseSources
+> Task :@react-native-community_netinfo:javaPreCompileRelease
+> Task :@react-native-community_async-storage:compileReleaseJavaWithJavac
+> Task :@react-native-community_async-storage:extractReleaseAnnotations
+> Task :@react-native-community_async-storage:mergeReleaseConsumerProguardFiles UP-TO-DATE
+> Task :@react-native-community_async-storage:mergeReleaseShaders
+> Task :@react-native-community_async-storage:compileReleaseShaders
+> Task :@react-native-community_async-storage:generateReleaseAssets
+> Task :@react-native-community_async-storage:packageReleaseAssets
+> Task :@react-native-community_async-storage:packageReleaseRenderscript NO-SOURCE
+> Task :@react-native-community_masked-view:compileReleaseJavaWithJavac
+> Task :@react-native-community_async-storage:prepareLintJarForPublish UP-TO-DATE
+> Task :@react-native-community_async-storage:processReleaseJavaRes NO-SOURCE
+
+> Task :@react-native-community_slider:compileReleaseJavaWithJavac
+Note: /home/cristian/Documentos/Projects/VeoTrans/veotrans-app/node_modules/@react-native-community/slider/android/src/main/java/com/reactnativecommunity/slider/ReactSliderManager.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :@react-native-community_masked-view:extractReleaseAnnotations
+> Task :@react-native-community_masked-view:mergeReleaseConsumerProguardFiles UP-TO-DATE
+> Task :@react-native-community_masked-view:mergeReleaseShaders
+> Task :@react-native-community_async-storage:transformResourcesWithMergeJavaResForRelease
+> Task :@react-native-community_slider:extractReleaseAnnotations
+> Task :@react-native-community_slider:mergeReleaseConsumerProguardFiles UP-TO-DATE
+> Task :@react-native-community_masked-view:compileReleaseShaders
+> Task :@react-native-community_masked-view:generateReleaseAssets
+> Task :@react-native-community_netinfo:compileReleaseJavaWithJavac
+> Task :@react-native-community_masked-view:packageReleaseAssets
+> Task :@react-native-community_slider:mergeReleaseShaders
+> Task :@react-native-community_async-storage:transformClassesAndResourcesWithSyncLibJarsForRelease
+> Task :@react-native-community_masked-view:packageReleaseRenderscript NO-SOURCE
+> Task :@react-native-community_masked-view:prepareLintJarForPublish UP-TO-DATE
+> Task :@react-native-community_slider:compileReleaseShaders
+> Task :@react-native-community_netinfo:extractReleaseAnnotations
+> Task :@react-native-community_slider:generateReleaseAssets
+> Task :@react-native-community_masked-view:processReleaseJavaRes NO-SOURCE
+> Task :@react-native-community_netinfo:mergeReleaseConsumerProguardFiles UP-TO-DATE
+> Task :@react-native-community_async-storage:mergeReleaseJniLibFolders
+> Task :@react-native-community_slider:packageReleaseAssets
+> Task :@react-native-community_slider:packageReleaseRenderscript NO-SOURCE
+> Task :@react-native-community_slider:prepareLintJarForPublish UP-TO-DATE
+> Task :@react-native-community_slider:processReleaseJavaRes NO-SOURCE
+> Task :@react-native-community_netinfo:mergeReleaseShaders
+> Task :@react-native-community_async-storage:transformNativeLibsWithMergeJniLibsForRelease
+> Task :@react-native-community_netinfo:compileReleaseShaders
+> Task :@react-native-community_netinfo:generateReleaseAssets
+> Task :@react-native-community_async-storage:transformNativeLibsWithSyncJniLibsForRelease
+> Task :@react-native-community_masked-view:transformResourcesWithMergeJavaResForRelease
+> Task :@react-native-community_slider:transformResourcesWithMergeJavaResForRelease
+> Task :@react-native-community_netinfo:packageReleaseAssets
+> Task :@react-native-community_netinfo:packageReleaseRenderscript NO-SOURCE
+> Task :@react-native-community_netinfo:prepareLintJarForPublish UP-TO-DATE
+> Task :@react-native-community_netinfo:processReleaseJavaRes NO-SOURCE
+> Task :@react-native-community_netinfo:transformResourcesWithMergeJavaResForRelease
+> Task :@react-native-community_slider:transformClassesAndResourcesWithSyncLibJarsForRelease
+> Task :@react-native-community_slider:mergeReleaseJniLibFolders
+> Task :@react-native-community_async-storage:bundleReleaseAar
+> Task :@react-native-community_async-storage:compileReleaseSources
+> Task :@react-native-community_masked-view:transformClassesAndResourcesWithSyncLibJarsForRelease
+> Task :@react-native-community_slider:transformNativeLibsWithMergeJniLibsForRelease
+> Task :@react-native-community_netinfo:transformClassesAndResourcesWithSyncLibJarsForRelease
+> Task :@react-native-community_slider:transformNativeLibsWithSyncJniLibsForRelease
+> Task :@react-native-community_masked-view:mergeReleaseJniLibFolders
+> Task :@react-native-community_netinfo:mergeReleaseJniLibFolders
+> Task :@react-native-community_masked-view:transformNativeLibsWithMergeJniLibsForRelease
+> Task :@react-native-community_masked-view:transformNativeLibsWithSyncJniLibsForRelease
+> Task :@react-native-community_netinfo:transformNativeLibsWithMergeJniLibsForRelease
+> Task :@react-native-community_netinfo:transformNativeLibsWithSyncJniLibsForRelease
+> Task :@react-native-community_slider:bundleReleaseAar
+> Task :@react-native-community_slider:compileReleaseSources
+> Task :@react-native-community_masked-view:bundleReleaseAar
+> Task :@react-native-community_masked-view:compileReleaseSources
+> Task :@react-native-community_netinfo:bundleReleaseAar
+> Task :@react-native-community_netinfo:compileReleaseSources
+> Task :@react-native-community_netinfo:mergeReleaseResources
+> Task :@react-native-community_masked-view:mergeReleaseResources
+> Task :@react-native-community_async-storage:mergeReleaseResources
+> Task :@react-native-community_slider:mergeReleaseResources
+> Task :@react-native-community_netinfo:verifyReleaseResources
+> Task :@react-native-community_netinfo:assembleRelease
+> Task :@react-native-community_netinfo:bundleLibCompileRelease
+> Task :app:generatePackageList
+> Task :app:preBuild
+> Task :react-native-android-open-settings:preBuild UP-TO-DATE
+> Task :react-native-android-open-settings:preReleaseBuild UP-TO-DATE
+> Task :react-native-android-open-settings:checkReleaseManifest
+> Task :react-native-android-open-settings:processReleaseManifest
+> Task :react-native-bluetooth-classic:preBuild UP-TO-DATE
+> Task :react-native-bluetooth-classic:preReleaseBuild UP-TO-DATE
+> Task :react-native-bluetooth-classic:checkReleaseManifest
+> Task :react-native-bluetooth-classic:processReleaseManifest
+> Task :react-native-device-info:preBuild UP-TO-DATE
+> Task :react-native-device-info:preReleaseBuild UP-TO-DATE
+> Task :react-native-device-info:checkReleaseManifest
+> Task :react-native-device-info:processReleaseManifest
+> Task :react-native-gesture-handler:preBuild UP-TO-DATE
+> Task :react-native-gesture-handler:preReleaseBuild UP-TO-DATE
+> Task :react-native-gesture-handler:checkReleaseManifest
+> Task :react-native-gesture-handler:processReleaseManifest
+> Task :react-native-linear-gradient:preBuild UP-TO-DATE
+> Task :react-native-linear-gradient:preReleaseBuild UP-TO-DATE
+> Task :react-native-linear-gradient:checkReleaseManifest
+> Task :react-native-linear-gradient:processReleaseManifest
+> Task :react-native-localization:preBuild UP-TO-DATE
+> Task :react-native-localization:preReleaseBuild UP-TO-DATE
+> Task :react-native-localization:checkReleaseManifest
+> Task :react-native-localization:processReleaseManifest
+> Task :react-native-safe-area-context:preBuild UP-TO-DATE
+> Task :react-native-safe-area-context:preReleaseBuild UP-TO-DATE
+> Task :react-native-safe-area-context:checkReleaseManifest
+> Task :react-native-safe-area-context:processReleaseManifest
+> Task :react-native-screens:preBuild UP-TO-DATE
+> Task :react-native-screens:preReleaseBuild UP-TO-DATE
+> Task :react-native-screens:checkReleaseManifest
+> Task :react-native-screens:processReleaseManifest
+> Task :react-native-splash-screen:preBuild UP-TO-DATE
+> Task :react-native-splash-screen:preReleaseBuild UP-TO-DATE
+> Task :react-native-splash-screen:checkReleaseManifest
+> Task :react-native-splash-screen:processReleaseManifest
+> Task :react-native-vector-icons:preBuild UP-TO-DATE
+> Task :react-native-vector-icons:preReleaseBuild UP-TO-DATE
+> Task :react-native-vector-icons:checkReleaseManifest
+> Task :react-native-vector-icons:processReleaseManifest
+> Task :react-native-video:preBuild UP-TO-DATE
+> Task :react-native-video:preReleaseBuild UP-TO-DATE
+> Task :react-native-video:checkReleaseManifest
+> Task :react-native-video:processReleaseManifest
+> Task :@react-native-community_masked-view:verifyReleaseResources
+> Task :@react-native-community_masked-view:assembleRelease
+> Task :@react-native-community_masked-view:bundleLibCompileRelease
+> Task :react-native-android-open-settings:compileReleaseAidl NO-SOURCE
+> Task :react-native-bluetooth-classic:compileReleaseAidl NO-SOURCE
+> Task :react-native-device-info:compileReleaseAidl NO-SOURCE
+> Task :react-native-gesture-handler:compileReleaseAidl NO-SOURCE
+> Task :react-native-linear-gradient:compileReleaseAidl NO-SOURCE
+> Task :react-native-localization:compileReleaseAidl NO-SOURCE
+> Task :react-native-safe-area-context:compileReleaseAidl NO-SOURCE
+> Task :react-native-screens:compileReleaseAidl NO-SOURCE
+> Task :react-native-splash-screen:compileReleaseAidl NO-SOURCE
+> Task :app:preReleaseBuild
+> Task :react-native-vector-icons:compileReleaseAidl NO-SOURCE
+> Task :react-native-video:compileReleaseAidl NO-SOURCE
+> Task :react-native-android-open-settings:packageReleaseRenderscript NO-SOURCE
+> Task :app:compileReleaseAidl NO-SOURCE
+> Task :react-native-bluetooth-classic:packageReleaseRenderscript NO-SOURCE
+> Task :react-native-device-info:packageReleaseRenderscript NO-SOURCE
+> Task :react-native-gesture-handler:packageReleaseRenderscript NO-SOURCE
+> Task :react-native-linear-gradient:packageReleaseRenderscript NO-SOURCE
+> Task :react-native-localization:packageReleaseRenderscript NO-SOURCE
+> Task :react-native-safe-area-context:packageReleaseRenderscript NO-SOURCE
+> Task :react-native-screens:packageReleaseRenderscript NO-SOURCE
+> Task :react-native-splash-screen:packageReleaseRenderscript NO-SOURCE
+> Task :react-native-video:packageReleaseRenderscript NO-SOURCE
+> Task :app:checkReleaseManifest
+> Task :react-native-vector-icons:packageReleaseRenderscript NO-SOURCE
+> Task :react-native-android-open-settings:compileReleaseRenderscript NO-SOURCE
+> Task :app:generateReleaseBuildConfig
+> Task :app:compileReleaseRenderscript NO-SOURCE
+> Task :react-native-android-open-settings:generateReleaseBuildConfig
+> Task :react-native-android-open-settings:generateReleaseResValues
+> Task :react-native-android-open-settings:generateReleaseResources
+> Task :react-native-android-open-settings:packageReleaseResources
+> Task :react-native-android-open-settings:generateReleaseRFile
+> Task :react-native-android-open-settings:prepareLintJar UP-TO-DATE
+> Task :react-native-android-open-settings:generateReleaseSources
+> Task :react-native-android-open-settings:javaPreCompileRelease
+> Task :react-native-android-open-settings:compileReleaseJavaWithJavac
+> Task :react-native-android-open-settings:bundleLibCompileRelease
+> Task :react-native-bluetooth-classic:compileReleaseRenderscript NO-SOURCE
+> Task :react-native-bluetooth-classic:generateReleaseBuildConfig
+> Task :react-native-bluetooth-classic:generateReleaseResValues
+> Task :react-native-bluetooth-classic:generateReleaseResources
+> Task :react-native-bluetooth-classic:packageReleaseResources
+> Task :@react-native-community_async-storage:verifyReleaseResources
+> Task :@react-native-community_async-storage:assembleRelease
+> Task :@react-native-community_async-storage:bundleLibCompileRelease
+> Task :react-native-device-info:compileReleaseRenderscript NO-SOURCE
+> Task :react-native-device-info:generateReleaseBuildConfig
+> Task :react-native-device-info:generateReleaseResValues
+> Task :react-native-device-info:generateReleaseResources
+> Task :@react-native-community_slider:verifyReleaseResources
+> Task :@react-native-community_slider:assembleRelease
+> Task :react-native-device-info:packageReleaseResources
+> Task :@react-native-community_slider:bundleLibCompileRelease
+> Task :react-native-gesture-handler:compileReleaseRenderscript NO-SOURCE
+> Task :react-native-bluetooth-classic:generateReleaseRFile
+> Task :react-native-bluetooth-classic:prepareLintJar UP-TO-DATE
+> Task :react-native-bluetooth-classic:generateReleaseSources
+> Task :react-native-gesture-handler:generateReleaseBuildConfig
+> Task :react-native-gesture-handler:generateReleaseResValues
+> Task :react-native-gesture-handler:generateReleaseResources
+> Task :react-native-bluetooth-classic:javaPreCompileRelease
+> Task :react-native-gesture-handler:packageReleaseResources
+> Task :react-native-gesture-handler:generateReleaseRFile
+> Task :react-native-gesture-handler:prepareLintJar UP-TO-DATE
+> Task :react-native-gesture-handler:generateReleaseSources
+> Task :react-native-gesture-handler:javaPreCompileRelease
+
+> Task :react-native-gesture-handler:compileReleaseJavaWithJavac
+Note: /home/cristian/Documentos/Projects/VeoTrans/veotrans-app/node_modules/react-native-gesture-handler/android/src/main/java/com/swmansion/gesturehandler/react/RNGestureHandlerButtonViewManager.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :react-native-gesture-handler:bundleLibCompileRelease
+> Task :react-native-linear-gradient:compileReleaseRenderscript NO-SOURCE
+> Task :react-native-linear-gradient:generateReleaseBuildConfig
+> Task :react-native-linear-gradient:generateReleaseResValues
+> Task :react-native-linear-gradient:generateReleaseResources
+> Task :react-native-linear-gradient:packageReleaseResources
+> Task :react-native-linear-gradient:generateReleaseRFile
+> Task :react-native-linear-gradient:prepareLintJar UP-TO-DATE
+> Task :react-native-linear-gradient:generateReleaseSources
+> Task :react-native-linear-gradient:javaPreCompileRelease
+> Task :react-native-device-info:generateReleaseRFile
+> Task :react-native-device-info:prepareLintJar UP-TO-DATE
+> Task :react-native-device-info:generateReleaseSources
+> Task :react-native-device-info:javaPreCompileRelease
+> Task :react-native-linear-gradient:compileReleaseJavaWithJavac
+> Task :react-native-linear-gradient:bundleLibCompileRelease
+> Task :react-native-localization:compileReleaseRenderscript NO-SOURCE
+> Task :react-native-localization:generateReleaseBuildConfig
+> Task :react-native-localization:generateReleaseResValues
+> Task :react-native-localization:generateReleaseResources
+> Task :react-native-localization:packageReleaseResources
+> Task :react-native-localization:generateReleaseRFile
+> Task :react-native-localization:prepareLintJar UP-TO-DATE
+> Task :react-native-localization:generateReleaseSources
+> Task :react-native-localization:javaPreCompileRelease
+
+> Task :react-native-device-info:compileReleaseJavaWithJavac
+Note: /home/cristian/Documentos/Projects/VeoTrans/veotrans-app/node_modules/react-native-device-info/android/src/main/java/com/learnium/RNDeviceInfo/RNDeviceModule.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :react-native-device-info:bundleLibCompileRelease
+> Task :react-native-safe-area-context:compileReleaseRenderscript NO-SOURCE
+> Task :react-native-safe-area-context:generateReleaseBuildConfig
+> Task :react-native-safe-area-context:generateReleaseResValues
+> Task :react-native-safe-area-context:generateReleaseResources
+> Task :react-native-safe-area-context:packageReleaseResources
+
+> Task :react-native-bluetooth-classic:compileReleaseJavaWithJavac
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :react-native-bluetooth-classic:bundleLibCompileRelease
+> Task :react-native-screens:compileReleaseRenderscript NO-SOURCE
+> Task :react-native-screens:generateReleaseBuildConfig
+> Task :react-native-screens:generateReleaseResValues
+> Task :react-native-screens:generateReleaseResources
+
+> Task :react-native-localization:compileReleaseJavaWithJavac
+Note: /home/cristian/Documentos/Projects/VeoTrans/veotrans-app/node_modules/react-native-localization/android/src/main/java/com/babisoft/ReactNativeLocalization/ReactNativeLocalization.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :react-native-screens:packageReleaseResources
+> Task :react-native-localization:bundleLibCompileRelease
+> Task :react-native-splash-screen:compileReleaseRenderscript NO-SOURCE
+> Task :react-native-splash-screen:generateReleaseBuildConfig
+> Task :react-native-splash-screen:generateReleaseResValues
+> Task :react-native-splash-screen:generateReleaseResources
+> Task :react-native-splash-screen:packageReleaseResources
+> Task :react-native-safe-area-context:generateReleaseRFile
+> Task :react-native-safe-area-context:prepareLintJar UP-TO-DATE
+> Task :react-native-safe-area-context:generateReleaseSources
+> Task :react-native-safe-area-context:javaPreCompileRelease
+> Task :react-native-splash-screen:generateReleaseRFile
+> Task :react-native-splash-screen:prepareLintJar UP-TO-DATE
+> Task :react-native-splash-screen:generateReleaseSources
+> Task :react-native-screens:generateReleaseRFile
+> Task :react-native-screens:prepareLintJar UP-TO-DATE
+> Task :react-native-screens:generateReleaseSources
+> Task :react-native-splash-screen:javaPreCompileRelease
+> Task :react-native-screens:javaPreCompileRelease
+> Task :react-native-safe-area-context:compileReleaseJavaWithJavac
+> Task :react-native-safe-area-context:bundleLibCompileRelease
+> Task :react-native-vector-icons:compileReleaseRenderscript NO-SOURCE
+> Task :react-native-vector-icons:generateReleaseBuildConfig
+> Task :react-native-vector-icons:generateReleaseResValues
+> Task :react-native-vector-icons:generateReleaseResources
+> Task :react-native-vector-icons:packageReleaseResources
+> Task :react-native-vector-icons:generateReleaseRFile
+> Task :react-native-vector-icons:prepareLintJar UP-TO-DATE
+> Task :react-native-vector-icons:generateReleaseSources
+> Task :react-native-vector-icons:javaPreCompileRelease
+> Task :react-native-splash-screen:compileReleaseJavaWithJavac
+> Task :react-native-splash-screen:bundleLibCompileRelease
+> Task :react-native-video:compileReleaseRenderscript NO-SOURCE
+> Task :react-native-video:generateReleaseBuildConfig
+> Task :react-native-video:generateReleaseResValues
+> Task :react-native-video:generateReleaseResources
+> Task :react-native-video:packageReleaseResources
+> Task :react-native-video:generateReleaseRFile
+> Task :react-native-video:prepareLintJar UP-TO-DATE
+> Task :react-native-video:generateReleaseSources
+> Task :react-native-video:javaPreCompileRelease
+> Task :react-native-vector-icons:compileReleaseJavaWithJavac
+> Task :react-native-vector-icons:bundleLibCompileRelease
+> Task :react-native-android-open-settings:prepareLintJarForPublish UP-TO-DATE
+> Task :react-native-bluetooth-classic:prepareLintJarForPublish UP-TO-DATE
+> Task :react-native-device-info:prepareLintJarForPublish UP-TO-DATE
+> Task :react-native-gesture-handler:prepareLintJarForPublish UP-TO-DATE
+> Task :react-native-linear-gradient:prepareLintJarForPublish UP-TO-DATE
+> Task :react-native-localization:prepareLintJarForPublish UP-TO-DATE
+> Task :react-native-safe-area-context:prepareLintJarForPublish UP-TO-DATE
+> Task :react-native-splash-screen:prepareLintJarForPublish UP-TO-DATE
+> Task :react-native-vector-icons:prepareLintJarForPublish UP-TO-DATE
+> Task :react-native-android-open-settings:mergeReleaseShaders
+> Task :react-native-android-open-settings:compileReleaseShaders
+> Task :react-native-android-open-settings:generateReleaseAssets
+> Task :react-native-android-open-settings:packageReleaseAssets
+> Task :react-native-bluetooth-classic:mergeReleaseShaders
+> Task :react-native-bluetooth-classic:compileReleaseShaders
+> Task :react-native-bluetooth-classic:generateReleaseAssets
+> Task :react-native-bluetooth-classic:packageReleaseAssets
+> Task :react-native-device-info:mergeReleaseShaders
+> Task :react-native-device-info:compileReleaseShaders
+> Task :react-native-device-info:generateReleaseAssets
+> Task :react-native-device-info:packageReleaseAssets
+> Task :react-native-gesture-handler:mergeReleaseShaders
+> Task :react-native-gesture-handler:compileReleaseShaders
+> Task :react-native-gesture-handler:generateReleaseAssets
+> Task :react-native-gesture-handler:packageReleaseAssets
+> Task :react-native-linear-gradient:mergeReleaseShaders
+> Task :react-native-linear-gradient:compileReleaseShaders
+> Task :react-native-linear-gradient:generateReleaseAssets
+> Task :react-native-linear-gradient:packageReleaseAssets
+> Task :react-native-localization:mergeReleaseShaders
+> Task :react-native-localization:compileReleaseShaders
+> Task :react-native-localization:generateReleaseAssets
+> Task :react-native-localization:packageReleaseAssets
+> Task :react-native-safe-area-context:mergeReleaseShaders
+> Task :react-native-safe-area-context:compileReleaseShaders
+> Task :react-native-safe-area-context:generateReleaseAssets
+> Task :react-native-safe-area-context:packageReleaseAssets
+> Task :react-native-splash-screen:mergeReleaseShaders
+> Task :react-native-splash-screen:compileReleaseShaders
+> Task :react-native-splash-screen:generateReleaseAssets
+> Task :react-native-splash-screen:packageReleaseAssets
+
+> Task :react-native-screens:compileReleaseJavaWithJavac
+Note: /home/cristian/Documentos/Projects/VeoTrans/veotrans-app/node_modules/react-native-screens/android/src/main/java/com/swmansion/rnscreens/ScreenStackFragment.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :react-native-vector-icons:mergeReleaseShaders
+> Task :react-native-screens:bundleLibCompileRelease
+> Task :react-native-screens:prepareLintJarForPublish UP-TO-DATE
+> Task :react-native-vector-icons:compileReleaseShaders
+> Task :react-native-vector-icons:generateReleaseAssets
+> Task :react-native-screens:mergeReleaseShaders
+> Task :react-native-vector-icons:packageReleaseAssets
+> Task :react-native-screens:compileReleaseShaders
+> Task :react-native-screens:generateReleaseAssets
+> Task :react-native-screens:packageReleaseAssets
+> Task :@react-native-community_async-storage:bundleLibRuntimeRelease
+> Task :@react-native-community_masked-view:bundleLibRuntimeRelease
+> Task :@react-native-community_netinfo:bundleLibRuntimeRelease
+> Task :@react-native-community_slider:bundleLibRuntimeRelease
+> Task :react-native-android-open-settings:bundleLibRuntimeRelease
+> Task :react-native-device-info:bundleLibRuntimeRelease
+> Task :react-native-bluetooth-classic:bundleLibRuntimeRelease
+> Task :react-native-linear-gradient:bundleLibRuntimeRelease
+> Task :react-native-localization:bundleLibRuntimeRelease
+> Task :react-native-gesture-handler:bundleLibRuntimeRelease
+> Task :react-native-safe-area-context:bundleLibRuntimeRelease
+> Task :react-native-screens:bundleLibRuntimeRelease
+> Task :react-native-splash-screen:bundleLibRuntimeRelease
+> Task :@react-native-community_async-storage:bundleLibResRelease
+> Task :@react-native-community_async-storage:transformNativeLibsWithIntermediateJniLibsForRelease
+> Task :react-native-vector-icons:bundleLibRuntimeRelease
+> Task :@react-native-community_masked-view:bundleLibResRelease
+> Task :@react-native-community_masked-view:transformNativeLibsWithIntermediateJniLibsForRelease
+> Task :@react-native-community_netinfo:bundleLibResRelease
+> Task :@react-native-community_netinfo:transformNativeLibsWithIntermediateJniLibsForRelease
+> Task :@react-native-community_slider:bundleLibResRelease
+> Task :react-native-android-open-settings:processReleaseJavaRes NO-SOURCE
+> Task :@react-native-community_slider:transformNativeLibsWithIntermediateJniLibsForRelease
+> Task :react-native-bluetooth-classic:processReleaseJavaRes NO-SOURCE
+> Task :react-native-android-open-settings:bundleLibResRelease
+> Task :react-native-bluetooth-classic:bundleLibResRelease
+> Task :react-native-android-open-settings:mergeReleaseJniLibFolders
+> Task :react-native-bluetooth-classic:mergeReleaseJniLibFolders
+> Task :react-native-android-open-settings:transformNativeLibsWithMergeJniLibsForRelease
+> Task :react-native-bluetooth-classic:transformNativeLibsWithMergeJniLibsForRelease
+> Task :react-native-android-open-settings:transformNativeLibsWithIntermediateJniLibsForRelease
+> Task :react-native-device-info:processReleaseJavaRes NO-SOURCE
+> Task :react-native-bluetooth-classic:transformNativeLibsWithIntermediateJniLibsForRelease
+> Task :react-native-gesture-handler:processReleaseJavaRes NO-SOURCE
+> Task :react-native-device-info:bundleLibResRelease
+> Task :react-native-device-info:mergeReleaseJniLibFolders
+> Task :react-native-gesture-handler:bundleLibResRelease
+> Task :react-native-gesture-handler:mergeReleaseJniLibFolders
+> Task :react-native-device-info:transformNativeLibsWithMergeJniLibsForRelease
+> Task :react-native-device-info:transformNativeLibsWithIntermediateJniLibsForRelease
+> Task :react-native-linear-gradient:processReleaseJavaRes NO-SOURCE
+> Task :react-native-gesture-handler:transformNativeLibsWithMergeJniLibsForRelease
+> Task :react-native-linear-gradient:bundleLibResRelease
+> Task :react-native-gesture-handler:transformNativeLibsWithIntermediateJniLibsForRelease
+> Task :react-native-localization:processReleaseJavaRes NO-SOURCE
+> Task :react-native-linear-gradient:mergeReleaseJniLibFolders
+> Task :react-native-localization:bundleLibResRelease
+> Task :react-native-linear-gradient:transformNativeLibsWithMergeJniLibsForRelease
+> Task :react-native-localization:mergeReleaseJniLibFolders
+> Task :react-native-linear-gradient:transformNativeLibsWithIntermediateJniLibsForRelease
+> Task :react-native-safe-area-context:processReleaseJavaRes NO-SOURCE
+> Task :react-native-localization:transformNativeLibsWithMergeJniLibsForRelease
+> Task :react-native-safe-area-context:bundleLibResRelease
+> Task :react-native-localization:transformNativeLibsWithIntermediateJniLibsForRelease
+> Task :react-native-screens:processReleaseJavaRes NO-SOURCE
+> Task :react-native-safe-area-context:mergeReleaseJniLibFolders
+> Task :react-native-screens:bundleLibResRelease
+> Task :react-native-safe-area-context:transformNativeLibsWithMergeJniLibsForRelease
+> Task :react-native-screens:mergeReleaseJniLibFolders
+> Task :react-native-safe-area-context:transformNativeLibsWithIntermediateJniLibsForRelease
+> Task :react-native-splash-screen:processReleaseJavaRes NO-SOURCE
+> Task :react-native-splash-screen:bundleLibResRelease
+> Task :react-native-screens:transformNativeLibsWithMergeJniLibsForRelease
+> Task :react-native-splash-screen:mergeReleaseJniLibFolders
+
+> Task :react-native-video:compileReleaseJavaWithJavac
+Note: /home/cristian/Documentos/Projects/VeoTrans/veotrans-app/node_modules/react-native-video/android/src/main/java/com/android/vending/expansion/zipfile/APEZProvider.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: /home/cristian/Documentos/Projects/VeoTrans/veotrans-app/node_modules/react-native-video/android/src/main/java/com/brentvatne/react/ReactVideoViewManager.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :react-native-screens:transformNativeLibsWithIntermediateJniLibsForRelease
+> Task :react-native-vector-icons:processReleaseJavaRes NO-SOURCE
+> Task :react-native-vector-icons:bundleLibResRelease
+> Task :react-native-video:bundleLibCompileRelease
+> Task :react-native-video:prepareLintJarForPublish UP-TO-DATE
+> Task :react-native-splash-screen:transformNativeLibsWithMergeJniLibsForRelease
+> Task :react-native-vector-icons:mergeReleaseJniLibFolders
+> Task :react-native-splash-screen:transformNativeLibsWithIntermediateJniLibsForRelease
+> Task :react-native-video:mergeReleaseShaders
+> Task :react-native-android-open-settings:extractReleaseAnnotations
+> Task :react-native-video:compileReleaseShaders
+> Task :react-native-android-open-settings:mergeReleaseConsumerProguardFiles UP-TO-DATE
+> Task :react-native-video:generateReleaseAssets
+> Task :react-native-vector-icons:transformNativeLibsWithMergeJniLibsForRelease
+> Task :react-native-vector-icons:transformNativeLibsWithIntermediateJniLibsForRelease
+> Task :react-native-video:packageReleaseAssets
+> Task :react-native-android-open-settings:transformResourcesWithMergeJavaResForRelease
+> Task :react-native-bluetooth-classic:extractReleaseAnnotations
+> Task :react-native-bluetooth-classic:mergeReleaseConsumerProguardFiles UP-TO-DATE
+> Task :react-native-video:bundleLibRuntimeRelease
+> Task :react-native-video:processReleaseJavaRes NO-SOURCE
+> Task :react-native-android-open-settings:transformClassesAndResourcesWithSyncLibJarsForRelease
+> Task :react-native-android-open-settings:transformNativeLibsWithSyncJniLibsForRelease
+> Task :react-native-video:bundleLibResRelease
+> Task :react-native-video:mergeReleaseJniLibFolders
+> Task :react-native-bluetooth-classic:transformResourcesWithMergeJavaResForRelease
+> Task :react-native-video:transformNativeLibsWithMergeJniLibsForRelease
+> Task :react-native-android-open-settings:bundleReleaseAar
+> Task :react-native-android-open-settings:compileReleaseSources
+> Task :react-native-video:transformNativeLibsWithIntermediateJniLibsForRelease
+> Task :react-native-device-info:extractReleaseAnnotations
+> Task :react-native-device-info:mergeReleaseConsumerProguardFiles UP-TO-DATE
+> Task :react-native-bluetooth-classic:transformClassesAndResourcesWithSyncLibJarsForRelease
+> Task :react-native-bluetooth-classic:transformNativeLibsWithSyncJniLibsForRelease
+> Task :react-native-device-info:transformResourcesWithMergeJavaResForRelease
+> Task :react-native-bluetooth-classic:bundleReleaseAar
+> Task :react-native-bluetooth-classic:compileReleaseSources
+> Task :react-native-device-info:transformClassesAndResourcesWithSyncLibJarsForRelease
+> Task :react-native-device-info:transformNativeLibsWithSyncJniLibsForRelease
+> Task :react-native-device-info:bundleReleaseAar
+> Task :react-native-device-info:compileReleaseSources
+
+> Task :app:bundleReleaseJsAndAssets
+warning: the transform cache was reset.
+
+> Task :react-native-bluetooth-classic:mergeReleaseResources
+> Task :react-native-android-open-settings:mergeReleaseResources
+> Task :react-native-device-info:mergeReleaseResources
+> Task :react-native-bluetooth-classic:verifyReleaseResources
+> Task :react-native-bluetooth-classic:assembleRelease
+> Task :react-native-gesture-handler:extractReleaseAnnotations
+> Task :react-native-gesture-handler:mergeReleaseConsumerProguardFiles UP-TO-DATE
+> Task :react-native-gesture-handler:transformResourcesWithMergeJavaResForRelease
+> Task :react-native-gesture-handler:transformClassesAndResourcesWithSyncLibJarsForRelease
+> Task :react-native-gesture-handler:transformNativeLibsWithSyncJniLibsForRelease
+> Task :react-native-gesture-handler:bundleReleaseAar
+> Task :react-native-gesture-handler:compileReleaseSources
+> Task :react-native-android-open-settings:verifyReleaseResources
+> Task :react-native-android-open-settings:assembleRelease
+> Task :react-native-linear-gradient:extractReleaseAnnotations
+> Task :react-native-linear-gradient:mergeReleaseConsumerProguardFiles UP-TO-DATE
+> Task :react-native-linear-gradient:transformResourcesWithMergeJavaResForRelease
+> Task :react-native-linear-gradient:transformClassesAndResourcesWithSyncLibJarsForRelease
+> Task :react-native-linear-gradient:transformNativeLibsWithSyncJniLibsForRelease
+> Task :react-native-linear-gradient:bundleReleaseAar
+> Task :react-native-linear-gradient:compileReleaseSources
+> Task :react-native-device-info:verifyReleaseResources
+> Task :react-native-device-info:assembleRelease
+> Task :react-native-localization:extractReleaseAnnotations
+> Task :react-native-localization:mergeReleaseConsumerProguardFiles UP-TO-DATE
+> Task :react-native-localization:transformResourcesWithMergeJavaResForRelease
+> Task :react-native-localization:transformClassesAndResourcesWithSyncLibJarsForRelease
+> Task :react-native-localization:transformNativeLibsWithSyncJniLibsForRelease
+> Task :react-native-localization:bundleReleaseAar
+> Task :react-native-localization:compileReleaseSources
+> Task :react-native-gesture-handler:mergeReleaseResources
+> Task :react-native-linear-gradient:mergeReleaseResources
+> Task :react-native-gesture-handler:verifyReleaseResources
+> Task :react-native-gesture-handler:assembleRelease
+> Task :react-native-safe-area-context:extractReleaseAnnotations
+> Task :react-native-safe-area-context:mergeReleaseConsumerProguardFiles UP-TO-DATE
+> Task :react-native-safe-area-context:transformResourcesWithMergeJavaResForRelease
+> Task :react-native-localization:mergeReleaseResources
+> Task :react-native-safe-area-context:transformClassesAndResourcesWithSyncLibJarsForRelease
+> Task :react-native-safe-area-context:transformNativeLibsWithSyncJniLibsForRelease
+> Task :react-native-safe-area-context:bundleReleaseAar
+> Task :react-native-safe-area-context:compileReleaseSources
+> Task :react-native-linear-gradient:verifyReleaseResources
+> Task :react-native-linear-gradient:assembleRelease
+> Task :react-native-screens:extractReleaseAnnotations
+> Task :react-native-screens:mergeReleaseConsumerProguardFiles UP-TO-DATE
+> Task :react-native-screens:transformResourcesWithMergeJavaResForRelease
+> Task :react-native-screens:transformClassesAndResourcesWithSyncLibJarsForRelease
+> Task :react-native-screens:transformNativeLibsWithSyncJniLibsForRelease
+> Task :react-native-screens:bundleReleaseAar
+> Task :react-native-screens:compileReleaseSources
+> Task :react-native-safe-area-context:mergeReleaseResources
+> Task :react-native-localization:verifyReleaseResources
+> Task :react-native-localization:assembleRelease
+> Task :react-native-splash-screen:extractReleaseAnnotations
+> Task :react-native-splash-screen:mergeReleaseConsumerProguardFiles UP-TO-DATE
+> Task :react-native-splash-screen:transformResourcesWithMergeJavaResForRelease
+> Task :react-native-splash-screen:transformClassesAndResourcesWithSyncLibJarsForRelease
+> Task :react-native-splash-screen:transformNativeLibsWithSyncJniLibsForRelease
+> Task :react-native-splash-screen:bundleReleaseAar
+> Task :react-native-splash-screen:compileReleaseSources
+> Task :react-native-safe-area-context:verifyReleaseResources
+> Task :react-native-safe-area-context:assembleRelease
+> Task :react-native-vector-icons:extractReleaseAnnotations
+> Task :react-native-vector-icons:mergeReleaseConsumerProguardFiles UP-TO-DATE
+> Task :react-native-screens:mergeReleaseResources
+> Task :react-native-vector-icons:transformResourcesWithMergeJavaResForRelease
+> Task :react-native-vector-icons:transformClassesAndResourcesWithSyncLibJarsForRelease
+> Task :react-native-vector-icons:transformNativeLibsWithSyncJniLibsForRelease
+> Task :react-native-vector-icons:bundleReleaseAar
+> Task :react-native-vector-icons:compileReleaseSources
+> Task :react-native-splash-screen:mergeReleaseResources
+> Task :react-native-vector-icons:mergeReleaseResources
+> Task :react-native-splash-screen:verifyReleaseResources
+> Task :react-native-splash-screen:assembleRelease
+> Task :react-native-video:extractReleaseAnnotations
+> Task :react-native-video:mergeReleaseConsumerProguardFiles UP-TO-DATE
+> Task :react-native-video:transformResourcesWithMergeJavaResForRelease
+> Task :react-native-screens:verifyReleaseResources
+> Task :react-native-screens:assembleRelease
+> Task :react-native-video:transformClassesAndResourcesWithSyncLibJarsForRelease
+> Task :react-native-video:transformNativeLibsWithSyncJniLibsForRelease
+> Task :react-native-video:bundleReleaseAar
+> Task :react-native-video:compileReleaseSources
+> Task :react-native-vector-icons:verifyReleaseResources
+> Task :react-native-vector-icons:assembleRelease
+> Task :react-native-video:mergeReleaseResources
+> Task :react-native-video:verifyReleaseResources
+> Task :react-native-video:assembleRelease
+
+> Task :app:bundleReleaseJsAndAssets
+Loading dependency graph, done.
+Failed to construct transformer:  Error: error:0308010C:digital envelope routines::unsupported
+    at new Hash (node:internal/crypto/hash:101:19)
+    at Object.createHash (node:crypto:139:10)
+    at stableHash (/home/cristian/Documentos/Projects/VeoTrans/veotrans-app/node_modules/react-native/node_modules/metro-cache/src/stableHash.js:19:8)
+    at JsTransformer.getCacheKey (/home/cristian/Documentos/Projects/VeoTrans/veotrans-app/node_modules/react-native/node_modules/metro/src/JSTransformer/worker.js:456:7)
+    at getTransformCacheKey (/home/cristian/Documentos/Projects/VeoTrans/veotrans-app/node_modules/react-native/node_modules/metro/src/DeltaBundler/Transformer/getTransformCacheKey.js:39:29)
+    at new Transformer (/home/cristian/Documentos/Projects/VeoTrans/veotrans-app/node_modules/react-native/node_modules/metro/src/DeltaBundler/Transformer.js:147:28)
+    at /home/cristian/Documentos/Projects/VeoTrans/veotrans-app/node_modules/react-native/node_modules/metro/src/Bundler.js:54:29 {
+  opensslErrorStack: [
+    'error:03000086:digital envelope routines::initialization error',
+    'error:0308010C:digital envelope routines::unsupported'
+  ],
+  library: 'digital envelope routines',
+  reason: 'unsupported',
+  code: 'ERR_OSSL_EVP_UNSUPPORTED'
+}
+error Cannot read properties of undefined (reading 'transformFile'). Run CLI with --verbose flag for more details.
+TypeError: Cannot read properties of undefined (reading 'transformFile')
+    at /home/cristian/Documentos/Projects/VeoTrans/veotrans-app/node_modules/react-native/node_modules/metro/src/Bundler.js:87:34
+    at Generator.next (<anonymous>)
+    at asyncGeneratorStep (/home/cristian/Documentos/Projects/VeoTrans/veotrans-app/node_modules/react-native/node_modules/metro/src/Bundler.js:14:24)
+    at _next (/home/cristian/Documentos/Projects/VeoTrans/veotrans-app/node_modules/react-native/node_modules/metro/src/Bundler.js:34:9)
+
+> Task :app:bundleReleaseJsAndAssets FAILED
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:bundleReleaseJsAndAssets'.
+> Process 'command 'node'' finished with non-zero exit value 1
+
+* Try:
+Run with --stacktrace option to get the stack trace. Run with --info or --debug option to get more log output. Run with --scan to get full insights.
+
+* Get more help at https://help.gradle.org
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 7.0.
+Use '--warning-mode all' to show the individual deprecation warnings.
+See https://docs.gradle.org/6.9/userguide/command_line_interface.html#sec:command_line_warnings
+
+BUILD FAILED in 1m 7s
+410 actionable tasks: 365 executed, 45 up-to-date

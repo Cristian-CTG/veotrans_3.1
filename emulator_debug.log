@@ -1,0 +1,21 @@
+INFO         | Android emulator version 36.2.12.0 (build_id 14214601) (CL:N/A)
+INFO         | Graphics backend: gfxstream
+INFO         | Found systemPath /home/cristian/Android/Sdk/system-images/android-19/default/x86/
+INFO         | Found systemPath /home/cristian/Android/Sdk/system-images/android-19/default/x86/
+INFO         | Guest GLES Driver: Auto (ext controls)
+WARNING      | Your GPU drivers may have a bug. Switching to software rendering.
+library_mode swangle_indirect gpu mode swangle_indirect
+INFO         | Checking system compatibility:
+INFO         |   Checking: hasSufficientDiskSpace
+INFO         |      Ok: Disk space requirements to run avd: `Android_4.4` are met
+INFO         |   Checking: hasSufficientHwGpu
+INFO         |      Ok: Hardware GPU compatibility checks are not required
+INFO         |   Checking: hasSufficientSystem
+INFO         |      Ok: System requirements to run avd: `Android_4.4` are met
+WARNING      | encryption is off
+ERROR        | x86 emulation currently requires hardware acceleration!
+CPU acceleration status: /dev/kvm is not found: VT disabled in BIOS or KVM kernel module not loaded
+More info on configuring VM acceleration on Linux:
+https://developer.android.com/studio/run/emulator-acceleration#vm-linux
+General information on acceleration: https://developer.android.com/studio/run/emulator-acceleration.
+
